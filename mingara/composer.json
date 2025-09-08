@@ -1,0 +1,11 @@
+{
+    "name": "codespace/mingara",
+    "description": "Ivan Final Year Project",
+    "authors": [
+        {
+            "name": "Emmanuel Levy",
+            "email": "114031947+wooliestchain@users.noreply.github.com"
+        }
+    ],
+    "require": {}
+}
