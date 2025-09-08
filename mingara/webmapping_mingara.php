@@ -823,7 +823,6 @@ session_start();
             </button>
             <button class="btn btn-primary" onclick="showAuthModal()">
                 <i class="fas fa-user"></i>
-                Connexion
                 <a class="logout" href="logout.php">Se déconnecter</a>
             </button>
         </div>
